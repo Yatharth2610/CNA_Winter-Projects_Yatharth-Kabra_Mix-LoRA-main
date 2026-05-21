@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Model artifacts
+*.pt
+*.bin
+*.safetensors
+lora_*/
+outputs/
+
+# Gradio
+flagged/
+
+# Colab / notebooks
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
